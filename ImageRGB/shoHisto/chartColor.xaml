@@ -8,28 +8,7 @@
         mc:Ignorable="d"
         Title="chartColor" Height="450" Width="800">
     <Grid>
-        <Grid.RowDefinitions>
-            <RowDefinition Height="50"/>
-            <RowDefinition/>
-        </Grid.RowDefinitions>
-
-        <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="100"/>
-            <ColumnDefinition/>
-        </Grid.ColumnDefinitions>
-        <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right">
-            <Button Name="btnclose" Content="X" Click="btnClose_Click" Width="40" Height="40" Background="Transparent" BorderBrush="Black"/>
-            <Button Name="btnsize" Content="[]" Click="btnSize_Click" Width="40" Height="40" Background="Transparent" BorderBrush="Black"/>
-            <Button Name="btnMiniMize" Content="_" Click="btnMinimize_Click" Width="40" Height="40" Background="Transparent" BorderBrush="Black"/>
-        </StackPanel>
         
-        <StackPanel Grid.Row="1" Grid.Column="0" Orientation="Vertical" VerticalAlignment="Center">
-            <Button Name="btnLoadImage" Content="🖼️ Load Image" Click="btnLoadImage_Click" Height="40" Margin="0,5,0,5" Padding="5" TextBlock.TextAlignment="Center" VerticalContentAlignment="Center"/>
-            <Separator Margin="0,10,0,10"/>
-            <Button Name="btnHistogram" Content="📊 Histogram" Click="btnHistogram_Click" Height="40" Margin="0,5,0,5" Padding="5" TextBlock.TextAlignment="Center" VerticalContentAlignment="Center"/>
-            <Separator Margin="0,10,0,10"/>
-            <Button Name="btnClear" Content="🗑️ Clear" Click="btnClear_Click" Height="40" Margin="0,5,0,5" Padding="5" TextBlock.TextAlignment="Center" VerticalContentAlignment="Center"/>
-        </StackPanel>
 
 
     </Grid>

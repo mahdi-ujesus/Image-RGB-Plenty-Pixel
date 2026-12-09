@@ -21,8 +21,9 @@ namespace ImageRGB.shoHisto
         public void DisplayHistogram(
             Telerik.Windows.Controls.ChartView.LineSeries redSeries,
             Telerik.Windows.Controls.ChartView.LineSeries greenSeries,
-            Telerik.Windows.Controls.ChartView.LineSeries blueSeries)
+            Telerik.Windows.Controls.ChartView.LineSeries blueSeries,string title)
         {
+            textBlogtitle.Text = title;
            
             histogramChart.Series.Add(redSeries);
             histogramChart.Series.Add(greenSeries);

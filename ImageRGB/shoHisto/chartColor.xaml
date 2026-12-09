@@ -5,7 +5,13 @@
         Height="250"
         Width="400">
 
+    
     <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock x:Name="textBlogtitle"/>
         <telerik:RadCartesianChart Name="histogramChart"  Margin="10">
             <telerik:RadCartesianChart.HorizontalAxis>
                 <telerik:LinearAxis/>

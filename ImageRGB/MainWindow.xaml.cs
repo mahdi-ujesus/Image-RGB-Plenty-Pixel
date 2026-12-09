@@ -9,6 +9,7 @@ using Telerik.Charting;
 using Telerik.Windows.Controls;
 using ImageRGB.shoHisto;
 using Telerik.Windows.Controls.ChartView;
+using System.Diagnostics.Metrics;
 
 namespace ImageRGB
 {
@@ -91,6 +92,22 @@ namespace ImageRGB
             }
         }
         
+        private void btnHistogram_Click(object sender,RoutedEventArgs e)
+        {
+            if (listBoxImage.SelectedIndex == -1)
+            {
+                MessageBox.Show($"Error occured you must choose at least one picture", MessageBoxButton.OK);
+            }
+            else
+            {
+                GenerateHistogram();
+            }
+        }
+
+        public void GenerateHistogram()
+        {
+
+        }
 
     }
 }

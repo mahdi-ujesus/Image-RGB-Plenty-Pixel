@@ -1007,6 +1007,25 @@
             <param name="innerException">The exception that is the cause of the current exception, 
             or a null reference (Nothing in Visual Basic) if no inner exception is specified.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.DuplicatedEmbeddedFileNameException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.DuplicatedEmbeddedFileNameException" /> class.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> 
+            that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> 
+            that contains contextual information about the source or destination.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.DuplicatedEmbeddedFileNameException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the 
+            <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/> method.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.DuplicatedJavaScriptNameException">
             <summary>
             Represents an exception for JavaScript with a duplicated name.
@@ -1030,6 +1049,25 @@
             <param name="message">The message that describes the error.</param>
             <param name="innerException">The exception that is the cause of the current exception, 
             or a null reference (Nothing in Visual Basic) if no inner exception is specified.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.DuplicatedJavaScriptNameException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.DuplicatedJavaScriptNameException" /> class.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> 
+            that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> 
+            that contains contextual information about the source or destination.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.DuplicatedJavaScriptNameException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the 
+            <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/> method.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.InvalidActionException">
             <summary>
@@ -1055,6 +1093,25 @@
             <param name="innerException">The exception that is the cause of the current exception, 
             or a null reference (Nothing in Visual Basic) if no inner exception is specified.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.InvalidActionException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.InvalidActionException" /> class.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> 
+            that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> 
+            that contains contextual information about the source or destination.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.InvalidActionException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the 
+            <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/> method.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.InvalidGraphicOperandsCountException">
             <summary>
             Represents an exception for importing a graphic operator with an invalid number of operands.
@@ -1079,6 +1136,25 @@
             <param name="innerException">The exception that is the cause of the current exception, 
             or a null reference (Nothing in Visual Basic) if no inner exception is specified.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.InvalidGraphicOperandsCountException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.InvalidGraphicOperandsCountException" /> class.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> 
+            that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> 
+            that contains contextual information about the source or destination.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.InvalidGraphicOperandsCountException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the 
+            <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/> method.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.InvalidAnnotationException">
             <summary>
             Represents an exception for an annotation which is not valid.
@@ -1101,6 +1177,13 @@
             </summary>
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.InvalidAnnotationException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.InvalidAnnotationException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedActionException">
             <summary>
@@ -1149,6 +1232,13 @@
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedAnnotationException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedAnnotationException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
         <member name="P:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedAnnotationException.AnnotationType">
             <summary>
             Gets the name of the action from the pdf file.
@@ -1190,6 +1280,23 @@
             </summary>
             <value>The charset format.</value>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedCharsetFormatException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedCharsetFormatException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedCharsetFormatException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedColorSpaceException">
             <summary>
             Represents an exception for a color space which is not supported.
@@ -1226,6 +1333,23 @@
             </summary>
             <value>The color space.</value>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedColorSpaceException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedColorSpaceException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedColorSpaceException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedCompressionMethodException">
             <summary>
             Represents an exception for importing a FlateDecode method which is not supported.
@@ -1249,6 +1373,25 @@
             <param name="message">The message that describes the error.</param>
             <param name="innerException">The exception that is the cause of the current exception, 
             or a null reference (Nothing in Visual Basic) if no inner exception is specified.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedCompressionMethodException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedCompressionMethodException" /> class.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> 
+            that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> 
+            that contains contextual information about the source or destination.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedCompressionMethodException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the 
+            <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/> method.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/>
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> 
+            structure that contains contextual information about the source or destination.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedEncryptionException">
             <summary>
@@ -1286,6 +1429,23 @@
             </summary>
             <value>The encryption code.</value>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedEncryptionException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedEncryptionException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedEncryptionException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedEncryptionRevisionException">
             <summary>
             Represents an exception for an encryption revision which is not supported.
@@ -1321,6 +1481,23 @@
             Gets or sets the encryption revision code.
             </summary>
             <value>The encryption revision code.</value>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedEncryptionRevisionException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedEncryptionRevisionException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedEncryptionRevisionException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method
+            </summary>SerializationInfo
+            <param name="info">The <see cref="T:System.Runtime.Serialization." />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFontException">
             <summary>
@@ -1358,6 +1535,23 @@
             </summary>
             <value>The type of the font.</value>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFontException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFontException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFontException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFontFamilyException">
             <summary>
             Represents an exception for a font family which is not supported.
@@ -1380,6 +1574,13 @@
             </summary>
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFontFamilyException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFontFamilyException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFunctionTypeException">
             <summary>
@@ -1423,6 +1624,23 @@
             </summary>
             <value>The type of the function.</value>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFunctionTypeException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFunctionTypeException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFunctionTypeException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedImageFormatException">
             <summary>
             Represents not supported image format exception.
@@ -1445,6 +1663,25 @@
             </summary>
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedImageFormatException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedImageFormatException" /> class.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> 
+            that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> 
+            that contains contextual information about the source or destination.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedImageFormatException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the 
+            <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/> method.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedPaintTypeException">
             <summary>
@@ -1488,6 +1725,23 @@
             </summary>
             <value>The type of the paint.</value>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedPaintTypeException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedPaintTypeException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedPaintTypeException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedPredefinedCMapException">
             <summary>
             Represents an exception for a predefined CMap which is not supported.
@@ -1524,6 +1778,23 @@
             </summary>
             <value>The name of the C map.</value>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedPredefinedCMapException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedPredefinedCMapException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedPredefinedCMapException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedReservedMethodException">
             <summary>
             Represents an exception for importing a FlateDecode reserved method which is not supported.
@@ -1547,6 +1818,25 @@
             <param name="message">The message that describes the error.</param>
             <param name="innerException">The exception that is the cause of the current exception, 
             or a null reference (Nothing in Visual Basic) if no inner exception is specified.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedReservedMethodException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedReservedMethodException" /> class.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo"/> 
+            that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext"/> 
+            that contains contextual information about the source or destination.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedReservedMethodException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the 
+            <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)"/> method.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedShadingTypeException">
             <summary>
@@ -1589,6 +1879,23 @@
             Gets or sets the type of the shading.
             </summary>
             <value>The type of the shading.</value>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedShadingTypeException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedShadingTypeException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedShadingTypeException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedStreamTypeException">
             <summary>
@@ -1640,6 +1947,23 @@
             </summary>
             <value>The supports read.</value>
         </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedStreamTypeException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedStreamTypeException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedStreamTypeException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedXObjectTypeException">
             <summary>
             Represents an exception for document with an XObject type which is not supported.
@@ -1662,6 +1986,13 @@
             </summary>
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedXObjectTypeException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedXObjectTypeException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFilterException">
             <summary>
@@ -1698,6 +2029,23 @@
             Gets the name of the filter.
             </summary>
             <value>The name of the filter.</value>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFilterException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFilterException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Fixed.Exceptions.NotSupportedFilterException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Fonts.StandardFontNames">
             <summary>
@@ -2012,12 +2360,6 @@
             </summary>
             <returns>True if the document should strip the JavaScript actions; otherwise, false.</returns>
         </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Export.PdfExportSettings.StripStructureTree">
-            <summary>
-            Specifies if the PDF document should strip structure tree on export.
-            </summary> 
-            <returns>True if the document should strip the structure tree; otherwise, false.</returns>
-        </member>
         <member name="P:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Export.PdfExportSettings.UserPassword">
             <summary>
             Gets or sets the user password.
@@ -2052,6 +2394,12 @@
             In order to be applied the IsEncrypted property should be set to true.
             </summary>
             <value>The user access permissions.</value>
+        </member>
+        <member name="P:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Export.PdfExportSettings.ShouldEmbedFonts">
+            <summary>
+            Specifies whether the font files should be embedded in the PDF document.
+            </summary>
+            <value>True if the font files should be exported.</value>
         </member>
         <member name="P:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Export.PdfExportSettings.FontEmbeddingType">
             <summary>
@@ -2372,11 +2720,6 @@
             Represents flate filter.
             </summary>
         </member>
-        <member name="F:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Filters.FlateDecode.NoCompression">
-            <summary>
-            The file is stored (no compression).
-            </summary>
-        </member>
         <member name="P:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Filters.FlateDecode.Name">
             <summary>
             Gets the name of the PDF filter.
@@ -2495,12 +2838,6 @@
             the original stream must be kept open while the document is in use. 
             When true, the original stream can be disposed after import, regardless of the reading mode.
             </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Import.PdfImportSettings.IgnoreMarkedContent">
-            <summary>
-            Specifies whether the PDF document should ignore marked content containers (if any) and only their content will be imported.
-            </summary>
-            <returns>True if the document should ignore marked content on import; otherwise, false.</returns>
         </member>
         <member name="M:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Import.PdfImportSettings.Telerik#Windows#Documents#Fixed#FormatProviders#Pdf#ExceptionHandling#IOnExceptionEventRaiser#CanRaiseEvent">
             <summary>
@@ -3059,28 +3396,6 @@
             Gets the count of the fields in the collection.
             </summary>
         </member>
-        <member name="T:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Streaming.PdfStreamSigner">
-            <summary>
-            Provides functionality to sign PDF documents.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Streaming.PdfStreamSigner.#ctor(System.IO.Stream)">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Streaming.PdfStreamSigner"/> class.
-            </summary>
-            <param name="outputStream">The output stream where the signed document will be written.</param>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Streaming.PdfStreamSigner.SignDocument(System.IO.Stream,Telerik.Windows.Documents.Fixed.Model.InteractiveForms.SignatureField,System.Int32,System.Nullable{System.TimeSpan})">
-            <summary>
-            Signs the PDF document.
-            </summary>
-            <param name="originalStream">The original PDF document stream.</param>
-            <param name="signatureField">The signature field to be added to the document.</param>
-            <param name="pageIndex">The index of the page where the signature will be added.</param>
-            <param name="timeout">The timeout for the operation.</param>
-            <exception cref="T:System.InvalidOperationException">Thrown when the signature field contains no widgets or more than one widget, as it must contain exactly one widget for proper signing.</exception>
-            <exception cref="T:System.ArgumentOutOfRangeException">Thrown when the page index is out of range.</exception>
-        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Streaming.PdfStreamWriter">
             <summary>
             Represents PDF file stream that writes file content directly to a given stream.
@@ -3273,11 +3588,6 @@
         <member name="P:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Streaming.PdfStreamWriterSettings.ImageCompression">
             <summary>
             Gets or sets the image compression type.
-            </summary>
-        </member>
-        <member name="E:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Streaming.PdfStreamWriterSettings.MergedFieldNameResolving">
-            <summary>
-            Occurs when trying to resolve conflicts between the fields names while merging instances with duplicated names.
             </summary>
         </member>
         <member name="M:Telerik.Windows.Documents.Fixed.FormatProviders.Pdf.Utilities.BytesHelper.GetUInt16BE(System.Byte[],System.Int32)">
@@ -3577,87 +3887,6 @@
             <summary>
             Gets or sets the JavaScript action to be performed to recalculate the value of this field when that of another field changes.
             </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Actions.FormFieldActionCollection.Equals(System.Object)">
-            <summary>
-             Returns a value indicating whether this instance is equal to a specified object.
-            </summary>
-            <param name="obj">An object to compare with this instance.</param>
-            <returns>true if obj equals the value of this instance; otherwise, false.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Actions.FormFieldActionCollection.GetHashCode">
-            <summary>
-             Returns the hash code for this instance.
-            </summary>
-            <returns>A hash code for the current object.</returns>
-        </member>
-        <member name="T:Telerik.Windows.Documents.Fixed.Model.Actions.GoToRAction">
-            <summary>
-            Represents a go to remote action.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Actions.GoToRAction.#ctor">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.Actions.GoToRAction" /> class.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Actions.GoToRAction.#ctor(System.String)">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.Actions.GoToRAction" /> class.
-            </summary>
-            <param name="file">The file.</param>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Actions.GoToRAction.#ctor(Telerik.Windows.Documents.Fixed.Model.Navigation.Destination)">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.Actions.GoToRAction" /> class.
-            </summary>
-            <param name="destination">The destination for the action.</param>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Actions.GoToRAction.#ctor(Telerik.Windows.Documents.Fixed.Model.Navigation.NamedDestination)">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.Actions.GoToRAction" /> class.
-            </summary>
-            <param name="namedDestination">The named destination for the action.</param>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.Actions.GoToRAction.File">
-            <summary>
-            Gets or sets the remote File for the action.
-            </summary>
-            <value>The remote File.</value>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.Actions.GoToRAction.OpenInNewWindow">
-            <summary>
-            Gets or sets a value indicating whether to open the destination document in a new window.
-            </summary>
-            <value>True if the document should be open in a new window, otherwise false.</value>
-        </member>
-        <member name="T:Telerik.Windows.Documents.Fixed.Model.Actions.LaunchAction">
-            <summary>
-            Represents launch action.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Actions.LaunchAction.#ctor">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.Actions.LaunchAction" /> class.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Actions.LaunchAction.#ctor(System.String)">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.Actions.LaunchAction" /> class.
-            </summary>
-            <param name="file">The file.</param>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.Actions.LaunchAction.File">
-            <summary>
-            Gets or sets the remote File for the action.
-            </summary>
-            <value>The remote File.</value>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.Actions.LaunchAction.OpenInNewWindow">
-            <summary>
-            Gets or sets a value indicating whether to open the destination document in a new window.
-            </summary>
-            <value>True if the document should be open in a new window, otherwise false.</value>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Model.Actions.NamedAction">
             <summary>
@@ -5196,28 +5425,6 @@
             Gets or sets boolean value indicating whether the annotation instance should be visualized when printing the document.
             </summary>
         </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.Annotations.Annotation.Telerik#Windows#Documents#Fixed#Model#IStructuralElement#StructureElement">
-            <summary>
-            Gets the <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/> associated with this marked content.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Annotations.Annotation.Telerik#Windows#Documents#Fixed#Model#IStructuralElement#AddStructureElement">
-            <summary>
-            Adds a new <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/> with the default tag value.
-            </summary>
-            <returns>
-            The newly created <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/>.
-            </returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Annotations.Annotation.AddStructureElement(System.String)">
-            <summary>
-            Adds a new <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/> with the specified tag.
-            </summary>
-            <param name="tag">The tag to associate with the structure element.</param>
-            <returns>
-            The newly created <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/>.
-            </returns>
-        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Model.Annotations.Link">
             <summary>
             Represents link annotation.
@@ -5742,19 +5949,6 @@
             <param name="source">The source.</param>
             <returns></returns>
         </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Collections.ContentElementCollection.AddMarkedContent">
-            <summary>
-            Adds the marked content.
-            </summary>
-            <returns>The marked content.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Collections.ContentElementCollection.AddMarkedContent(System.String)">
-            <summary>
-            Adds the marked content.
-            </summary>
-            <param name="tag">The tag.</param>
-            <returns>The marked content.</returns>
-        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Model.Collections.DocumentElementCollection`2">
             <summary>
             Represents base DocumentElementCollection.
@@ -5791,18 +5985,6 @@
             Creates new instance of RadFixedPage and add it to the collection.
             </summary>
             <returns>The new RadFixedPage instance.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Collections.PageCollection.OnAfterAdd(Telerik.Windows.Documents.Fixed.Model.RadFixedPage)">
-            <summary>
-            Executes the action after the item is added to the collection.
-            </summary>
-            <param name="item"></param>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Collections.PageCollection.OnAfterRemove(Telerik.Windows.Documents.Fixed.Model.RadFixedPage)">
-            <summary>
-            Executes the action after the item is removed from the collection.
-            </summary>
-            <param name="item"></param>
         </member>
         <member name="M:Telerik.Windows.Documents.Fixed.Model.ColorSpaces.CalGray.GetColorFromLookup(System.Byte[],System.Int32)">
             <summary>
@@ -6792,7 +6974,7 @@
             </summary>
             <value>The position.</value>
         </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Common.PositionContentElement.CreateClonedInstance``1">
+        <member name="M:Telerik.Windows.Documents.Fixed.Model.Common.PositionContentElement.CreateClonedInstance">
             <summary>
             Creates the cloned instance.
             </summary>
@@ -6895,11 +7077,6 @@
         <member name="F:Telerik.Windows.Documents.Fixed.Model.Common.FixedDocumentElementType.EmbeddedFiles">
             <summary>
             EmbeddedFiles element type.
-            </summary>
-        </member>
-        <member name="F:Telerik.Windows.Documents.Fixed.Model.Common.FixedDocumentElementType.MarkedContent">
-            <summary>
-            MarkedContent element type.
             </summary>
         </member>
         <member name="F:Telerik.Windows.Documents.Fixed.Model.Common.FixedDocumentElementType.PositionMarker">
@@ -7053,12 +7230,6 @@
             </summary>
             <value>The alpha constant.</value>
         </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.InherentTextPropertiesOwner.StrokeAlphaConstant">
-            <summary>
-            Gets or sets the stroke alpha constant. Specifying the constant shape or constant opacity value to be used for stroking operations.
-            </summary>
-            <value>The stroke alpha constant.</value>
-        </member>
         <member name="P:Telerik.Windows.Documents.Fixed.Model.TextPropertiesOwner.CharacterSpacing">
             <summary>
             Gets or sets the character spacing.
@@ -7154,12 +7325,6 @@
             Gets or sets the alpha constant. Specifying the constant shape or constant opacity value to be used for nonstroking operations.
             </summary>
             <value>The alpha constant.</value>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.TextPropertiesOwner.StrokeAlphaConstant">
-            <summary>
-            Gets or sets the stroke alpha constant. Specifying the constant shape or constant opacity value to be used for stroking operations.
-            </summary>
-            <value>The stroke alpha constant.</value>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Model.Data.ImageFormat">
             <summary>
@@ -8750,12 +8915,6 @@
             </summary>
             <returns>The remaining block element.</returns>
         </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.Editing.Flow.IBlockElement.HasOpenMarkedContent">
-            <summary>
-            Gets a value indicating whether this instance has open marked content.
-            </summary>
-            <value> Boolean value indicating whether this instance has open marked content.</value>
-        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Model.Editing.Flow.TableLayoutType">
             <summary>
             Specifies the algorithm which shall be used to lay out the contents of this table.
@@ -9357,12 +9516,6 @@
             Boolean value indicating whether there is any pending content after the last measure.
             </value>
         </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.Editing.Tables.Table.HasOpenMarkedContent">
-            <summary>
-            Gets a value indicating whether this instance has open marked content.
-            </summary>
-            <value> Boolean value indicating whether this instance has open marked content.</value>
-        </member>
         <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.Tables.Table.Measure">
             <summary>
             Measures this instance in infinity.
@@ -9656,12 +9809,6 @@
             </summary>
             <value>The pending elements.</value>
         </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.Editing.Block.HasOpenMarkedContent">
-            <summary>
-            Gets a value indicating whether this instance has open marked content.
-            </summary>
-            <value> Boolean value indicating whether this instance has open marked content.</value>
-        </member>
         <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.Block.InsertText(System.String)">
             <summary>
             Inserts the text.
@@ -9801,16 +9948,6 @@
         <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.Block.InsertHyperlinkEnd">
             <summary>
             Inserts hyperlink end.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.Block.InsertMarkedContentStart">
-            <summary>
-            Inserts marked content start.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.Block.InsertMarkedContentEnd">
-            <summary>
-            Inserts marked content end.
             </summary>
         </member>
         <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.Block.Insert(Telerik.Windows.Documents.Fixed.Model.Common.PositionContentElement)">
@@ -10210,12 +10347,6 @@
             </summary>
             <param name="block">The block.</param>
         </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.RadFixedDocumentEditor.InsertMarkedContent(Telerik.Windows.Documents.Fixed.Model.MarkedContent)">
-            <summary>
-            Inserts the marked content.
-            </summary>
-            <param name="markedContent">The marked content.</param>
-        </member>
         <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.RadFixedDocumentEditor.Dispose">
             <summary>
             Finishes the pages and closes the document.
@@ -10593,23 +10724,6 @@
             Draws the specified element.
             </summary>
             <param name="element">The element.</param>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.FixedContentEditor.Draw(Telerik.Windows.Documents.Fixed.Model.MarkedContent)">
-            <summary>
-            Draws the specified element.
-            </summary>
-            <param name="element">The element.</param>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.FixedContentEditor.InsertMarkedContentStart(System.String)">
-            <summary>
-            Inserts the start of marked content.
-            </summary>
-            <param name="tag">The tag.</param>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.FixedContentEditor.InsertMarkedContentEnd">
-            <summary>
-            Inserts the end of marked content.
-            </summary>
         </member>
         <member name="M:Telerik.Windows.Documents.Fixed.Model.Editing.FixedContentEditor.SavePosition">
             <summary>
@@ -11501,19 +11615,6 @@
             Gets the widgets.
             </summary>
         </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.InteractiveForms.FormField.Equals(System.Object)">
-            <summary>
-             Returns a value indicating whether this instance is equal to a specified object.
-            </summary>
-            <param name="obj">An object to compare with this instance.</param>
-            <returns>true if obj equals the value of this instance; otherwise, false.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.InteractiveForms.FormField.GetHashCode">
-            <summary>
-             Returns the hash code for this instance.
-            </summary>
-            <returns>A hash code for the current object.</returns>
-        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Model.InteractiveForms.FormField`1">
             <summary>
             Represents FormField providing a collection of type specific widgets.
@@ -12048,12 +12149,7 @@
             </summary>
             <value>The stroke alpha constant.</value>
         </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Graphics.Path.Clone">
-            <summary>
-            Creates a deep copy of this document element/>.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Graphics.Path.CreateClonedInstance``1">
+        <member name="M:Telerik.Windows.Documents.Fixed.Model.Graphics.Path.CreateClonedInstance">
             <summary>
             Creates the cloned instance.
             </summary>
@@ -12086,234 +12182,6 @@
             Gets the geometry bounds.
             </summary>
             <returns></returns>
-        </member>
-        <member name="T:Telerik.Windows.Documents.Fixed.Model.IStructuralElement">
-            <summary>
-            Represents an interface for structure elements in a fixed document.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.IStructuralElement.StructureElement">
-            <summary>
-            Gets the <see cref="P:Telerik.Windows.Documents.Fixed.Model.IStructuralElement.StructureElement"/> associated with this marked content.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.IStructuralElement.AddStructureElement">
-            <summary>
-            Adds a new structure element.
-            </summary>
-            <returns>The newly added structure element.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.IStructuralElement.AddStructureElement(Telerik.Windows.Documents.Fixed.Model.StructureElement)">
-            <summary>
-            Adds a new structure element.
-            </summary>
-            <param name="element"> The structure element to be added.</param>
-        </member>
-        <member name="T:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection">
-            <summary>
-            Represents a collection of structure elements.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.#ctor(Telerik.Windows.Documents.Fixed.Model.StructureTree)">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection"/> class.
-            </summary>
-            <param name="parent">The parent structure tree.</param>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.Item(System.Int32)">
-            <summary>
-            Gets or sets the <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/> at the specified index.
-            </summary>
-            <param name="index">The index.</param>
-            <returns>The structure element at the specified index.</returns>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.Count">
-            <summary>
-            Gets the number of elements contained in the collection.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.IsReadOnly">
-            <summary>
-            Gets a value indicating whether the collection is read-only.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.Add(Telerik.Windows.Documents.Fixed.Model.StructureElement)">
-            <summary>
-            Adds a structure element to the collection.
-            </summary>
-            <param name="item">The structure element to add.</param>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.Clear">
-            <summary>
-            Removes all elements from the collection.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.Contains(Telerik.Windows.Documents.Fixed.Model.StructureElement)">
-            <summary>
-            Determines whether the collection contains a specific value.
-            </summary>
-            <param name="item">The structure element to locate in the collection.</param>
-            <returns>true if the structure element is found; otherwise, false.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.CopyTo(Telerik.Windows.Documents.Fixed.Model.StructureElement[],System.Int32)">
-            <summary>
-            Copies the elements of the collection to an array, starting at a particular array index.
-            </summary>
-            <param name="array">The array to copy elements to.</param>
-            <param name="arrayIndex">The zero-based index in the array at which copying begins.</param>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.GetEnumerator">
-            <summary>
-            Returns an enumerator that iterates through the collection.
-            </summary>
-            <returns>An enumerator for the collection.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.IndexOf(Telerik.Windows.Documents.Fixed.Model.StructureElement)">
-            <summary>
-            Determines the index of a specific item in the collection.
-            </summary>
-            <param name="item">The structure element to locate in the collection.</param>
-            <returns>The index of the structure element if found; otherwise, -1.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.Insert(System.Int32,Telerik.Windows.Documents.Fixed.Model.StructureElement)">
-            <summary>
-            Inserts a structure element at the specified index.
-            </summary>
-            <param name="index">The zero-based index at which the structure element should be inserted.</param>
-            <param name="item">The structure element to insert.</param>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.Remove(Telerik.Windows.Documents.Fixed.Model.StructureElement)">
-            <summary>
-            Removes the first occurrence of a specific structure element from the collection.
-            </summary>
-            <param name="item">The structure element to remove.</param>
-            <returns>true if the structure element was successfully removed; otherwise, false.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElementsCollection.RemoveAt(System.Int32)">
-            <summary>
-            Removes the structure element at the specified index.
-            </summary>
-            <param name="index">The zero-based index of the structure element to remove.</param>
-        </member>
-        <member name="T:Telerik.Windows.Documents.Fixed.Model.MarkedContent">
-            <summary>
-            Represents marked content in a fixed document.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.MarkedContent.#ctor">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.MarkedContent"/> class.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.MarkedContent.Content">
-            <summary>
-            Gets the content elements of the marked content.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.MarkedContent.Telerik#Windows#Documents#Fixed#Model#IStructuralElement#StructureElement">
-            <summary>
-            Gets the <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/> associated with this marked content.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.MarkedContent.ElementType">
-            <summary>
-            Gets the type of the fixed document element.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.MarkedContent.Tag">
-            <summary>
-            Gets or sets the marker tag of the marked content.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.MarkedContent.Properties">
-            <summary>
-            Gets or sets the properties of the marked content.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.MarkedContent.Telerik#Windows#Documents#Fixed#Model#IStructuralElement#AddStructureElement">
-            <summary>
-            Adds a new <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/> with the default tag value.
-            </summary>
-            <returns>
-            The newly created <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/>.
-            </returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.MarkedContent.AddStructureElement(System.String)">
-            <summary>
-            Adds a new <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/> with the specified tag.
-            </summary>
-            <param name="tag">The tag to associate with the structure element.</param>
-            <returns>
-            The newly created <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/>.
-            </returns>
-        </member>
-        <member name="T:Telerik.Windows.Documents.Fixed.Model.StructureElement">
-            <summary>
-            Represents a structure element in the document.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElement.#ctor">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/> class.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElement.#ctor(System.String)">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/> class with the specified type and page.
-            </summary>
-            <param name="type">The type of the structure element.</param>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureElement.#ctor(System.String,Telerik.Windows.Documents.Fixed.Model.RadFixedPage)">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureElement"/> class with the specified type and page.
-            </summary>
-            <param name="type">The type of the structure element.</param>
-            <param name="page">The page associated with the structure element.</param>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.StructureElement.ActualText">
-            <summary>
-            Gets or sets the actual text of the structure element.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.StructureElement.AlternateDiscription">
-            <summary>
-            Gets or sets the alternate description of the structure element.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.StructureElement.Type">
-            <summary>
-            Gets or sets the type of the structure element.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.StructureElement.Page">
-            <summary>
-            Gets or sets the page associated with the structure element.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.StructureElement.Parent">
-            <summary>
-            Gets or sets the parent structure tree of the structure element.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.StructureElement.Attributes">
-            <summary>
-            Gets or sets the attributes of the structure element.
-            </summary>
-        </member>
-        <member name="T:Telerik.Windows.Documents.Fixed.Model.StructureTree">
-            <summary>
-            Represents the root of the structure elements tree of the document.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.StructureTree.ChildElements">
-            <summary>
-            Gets the collection of child elements in the structure tree.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.StructureTree.#ctor">
-            <summary>
-            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Fixed.Model.StructureTree"/> class.
-            </summary>
         </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Model.MergedFormFieldNameResolvingEventArgs">
             <summary>
@@ -12697,12 +12565,6 @@
             Represents destination container interface.
             </summary>
         </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Objects.PositionMarker.CreateClonedInstance``1">
-            <summary>
-            Creates the cloned instance.
-            </summary>
-            <returns> The cloned instance. </returns>
-        </member>
         <member name="T:Telerik.Windows.Documents.Fixed.Model.Objects.Form">
             <summary>
             Represents form element which allows to reuse PDF content by using <see cref="T:Telerik.Windows.Documents.Fixed.Model.Resources.FormSource"/>.
@@ -12738,12 +12600,7 @@
             </summary>
             <value>The stroke alpha constant.</value>
         </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Objects.Form.Clone">
-            <summary>
-            Creates a deep copy of this document element/>.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Objects.Form.CreateClonedInstance``1">
+        <member name="M:Telerik.Windows.Documents.Fixed.Model.Objects.Form.CreateClonedInstance">
             <summary>
             Creates the cloned instance.
             </summary>
@@ -12789,12 +12646,7 @@
             </summary>
             <returns>The <see cref="T:System.Windows.Media.Imaging.BitmapSource"/> instance.</returns>
         </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Objects.Image.Clone">
-            <summary>
-            Creates a deep copy of this document element/>.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Objects.Image.CreateClonedInstance``1">
+        <member name="M:Telerik.Windows.Documents.Fixed.Model.Objects.Image.CreateClonedInstance">
             <summary>
             Creates the cloned instance.
             </summary>
@@ -13234,24 +13086,13 @@
             </summary>
             <value>The alpha constant.</value>
         </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.Text.TextFragment.StrokeAlphaConstant">
-            <summary>
-            Gets or sets the stroke alpha constant. Specifying the constant shape or constant opacity value to be used for stroking operations.
-            </summary>
-            <value>The stroke alpha constant.</value>
-        </member>
         <member name="M:Telerik.Windows.Documents.Fixed.Model.Text.TextFragment.ToString">
             <summary>
             Returns a string that represents the current object.
             </summary>
             <returns>A string that represents the current object.</returns>
         </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Text.TextFragment.Clone">
-            <summary>
-            Creates a deep copy of this document element/>.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.Text.TextFragment.CreateClonedInstance``1">
+        <member name="M:Telerik.Windows.Documents.Fixed.Model.Text.TextFragment.CreateClonedInstance">
             <summary>
             Creates the cloned instance.
             </summary>
@@ -13385,21 +13226,11 @@
             Gets whether the document has layers.
             </summary>
         </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.RadFixedDocument.StructureTree">
-            <summary>
-            Gets or sets the structure tree of the document.
-            </summary>
-        </member>
         <member name="P:Telerik.Windows.Documents.Fixed.Model.RadFixedDocument.JavaScripts">
             <summary>
             Gets the named JavaScript collection.
             </summary>
             <value>The JavaScripts.</value>
-        </member>
-        <member name="P:Telerik.Windows.Documents.Fixed.Model.RadFixedDocument.Language">
-            <summary>
-            Gets or sets the language of the document.
-            </summary>
         </member>
         <member name="M:Telerik.Windows.Documents.Fixed.Model.RadFixedDocument.Merge(Telerik.Windows.Documents.Fixed.Model.RadFixedDocument)">
             <summary>
@@ -13427,18 +13258,6 @@
             Clones the document content.
             </summary>
             <returns>The cloned RadFixedDocument instance.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.RadFixedDocument.ToSimpleTextDocument">
-            <summary>
-            Converts the current document to a plain text document.
-            </summary>
-            <returns>An instance of <see cref="T:Telerik.Windows.Documents.TextRepresentation.ISimpleTextDocument"/> representing the plain text version of the document.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Fixed.Model.RadFixedDocument.ToSimpleTextDocument(System.Int32,System.Int32)">
-            <summary>
-            Converts the current document to a plain text document.
-            </summary>
-            <returns>An instance of <see cref="T:Telerik.Windows.Documents.TextRepresentation.ISimpleTextDocument"/> representing the plain text version of the document.</returns>
         </member>
         <member name="P:Telerik.Windows.Documents.Fixed.Model.RadFixedDocument.Selection">
             <summary>

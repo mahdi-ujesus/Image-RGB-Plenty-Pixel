@@ -1358,6 +1358,11 @@
             Provides functionality to save and load persistence data to and from the IsolatedStorage.
             </summary>
         </member>
+        <member name="M:Telerik.Windows.Persistence.Storage.IsolatedStorageProvider.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Persistence.Storage.IsolatedStorageProvider"/> class.
+            </summary>
+        </member>
         <member name="M:Telerik.Windows.Persistence.Storage.IsolatedStorageProvider.#ctor(Telerik.Windows.Persistence.PersistenceManager)">
             <summary>
             Initializes a new instance of the <see cref="T:Telerik.Windows.Persistence.Storage.IsolatedStorageProvider"/> class.

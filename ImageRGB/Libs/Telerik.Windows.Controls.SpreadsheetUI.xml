@@ -24,16 +24,6 @@
             Gets or sets the area that will contain the backstage.
             </summary>
         </member>
-        <member name="F:Telerik.Windows.Controls.RadSpreadsheetRibbon.IsMinimizedProperty">
-            <summary>
-            Gets or sets a value indicating whether the SpreadSheetRibbon is minimized.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Controls.RadSpreadsheetRibbon.IsMinimized">
-            <summary>
-            Gets or sets a value indicating whether the SpreadSheetRibbon is minimized.
-            </summary>
-        </member>
         <member name="P:Telerik.Windows.Controls.RadSpreadsheetRibbon.BackstageClippingElement">
             <summary>
             Gets or sets the area that will contain the backstage.

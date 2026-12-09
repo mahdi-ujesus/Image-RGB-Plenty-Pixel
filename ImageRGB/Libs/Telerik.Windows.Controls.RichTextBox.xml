@@ -45414,11 +45414,6 @@
             The direction is not know at this point
             </summary>
         </member>
-        <member name="F:Telerik.Windows.Documents.MoveCaretDirections.TabBackward">
-            <summary>
-            Move to the beginning of the line or cell.
-            </summary>
-        </member>
         <member name="T:Telerik.Windows.Documents.Selection.DocumentSelection">
             <summary>
             Represents a selection in a <see cref="T:Telerik.Windows.Documents.Model.RadDocument"/>.

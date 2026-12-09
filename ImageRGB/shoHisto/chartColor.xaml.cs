@@ -1,15 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Shapes;
+﻿using System.Windows;
+using System.Diagnostics.Metrics;
+using Telerik.Windows.Documents.Model.Drawing.Charts;
 using Telerik.Windows.Controls;
+using Telerik.Windows.Controls.ChartView; // <-- Add this using directive
+using System.Windows.Controls;
 
 namespace ImageRGB.shoHisto
 {
@@ -22,5 +16,19 @@ namespace ImageRGB.shoHisto
         {
             InitializeComponent();
         }
+
+        // Fully qualify LineSeries to resolve ambiguity
+        public void DisplayHistogram(
+            Telerik.Windows.Controls.ChartView.LineSeries redSeries,
+            Telerik.Windows.Controls.ChartView.LineSeries greenSeries,
+            Telerik.Windows.Controls.ChartView.LineSeries blueSeries)
+        {
+           
+            histogramChart.Series.Add(redSeries);
+            histogramChart.Series.Add(greenSeries);
+            histogramChart.Series.Add(blueSeries);
+        }
     }
 }
+
+

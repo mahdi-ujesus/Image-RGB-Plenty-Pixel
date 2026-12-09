@@ -23373,17 +23373,7 @@
         </member>
         <member name="F:Telerik.Windows.Controls.Map.AzureMapProvider.TileSetProperty">
             <summary>
-            Identifies the <see cref="P:Telerik.Windows.Controls.Map.AzureMapProvider.TileSet"/> dependency property.
-            </summary>
-        </member>
-        <member name="F:Telerik.Windows.Controls.Map.AzureMapProvider.LanguageProperty">
-            <summary>
-            Identifies the <see cref="P:Telerik.Windows.Controls.Map.AzureMapProvider.Language"/> dependency property.
-            </summary>
-        </member>
-        <member name="F:Telerik.Windows.Controls.Map.AzureMapProvider.APIVersionProperty">
-            <summary>
-            Identifies the <see cref="P:Telerik.Windows.Controls.Map.AzureMapProvider.APIVersion"/> dependency property.
+            Initializes a new instance of the AzureMapsProvider class.
             </summary>
         </member>
         <member name="M:Telerik.Windows.Controls.Map.AzureMapProvider.#ctor">
@@ -23406,18 +23396,6 @@
         <member name="P:Telerik.Windows.Controls.Map.AzureMapProvider.TileSet">
             <summary>
             Gets or sets the Azure Maps tile set.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Controls.Map.AzureMapProvider.Language">
-            <summary>
-            Gets or sets the language of the AzureMapProvider.
-            For list of all supported languages check <see href="https://learn.microsoft.com/en-us/azure/azure-maps/supported-languages"/>.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Controls.Map.AzureMapProvider.APIVersion">
-            <summary>
-            Gets or sets the Azure Maps 'Render' Rest API version.
-            For more information check <see href="https://docs.microsoft.com/en-us/rest/api/maps/"/>.
             </summary>
         </member>
         <member name="P:Telerik.Windows.Controls.Map.AzureMapProvider.UserAccessibleModes">
@@ -27647,7 +27625,8 @@
             <param name="uniqueId">Base source unique ID.</param>
             <returns>Unique ID of the map source with applied modes.</returns>
             <remarks>
-            Some providers can have different modes for the same base source.
+            Some providers (Bing, for example) can have different modes
+            for the same base source (arial with/without labels in Bing, for example).
             This method allows apply this kind of modes to the base source.
             </remarks>
         </member>
@@ -34457,7 +34436,7 @@
         <member name="P:Telerik.Windows.Controls.Map.ProtocolHelper.UseHttpsScheme">
             <summary>
             Gets or sets a value indicating the Uri scheme to be used in
-            <see cref="T:Telerik.Windows.Controls.Map.OpenStreetMapProvider"/>, <see cref="T:Telerik.Windows.Controls.Map.ArcGisMapProvider"/> and <see cref="T:Telerik.Windows.Controls.Map.WmsTiledProvider"/>.
+            <see cref="T:Telerik.Windows.Controls.Map.BingRestMapProvider"/>, <see cref="T:Telerik.Windows.Controls.Map.OpenStreetMapProvider"/>, <see cref="T:Telerik.Windows.Controls.Map.ArcGisMapProvider"/> and <see cref="T:Telerik.Windows.Controls.Map.WmsTiledProvider"/>.
             </summary>
         </member>
         <member name="P:Telerik.Windows.Controls.Map.ProtocolHelper.SecurityMode">

@@ -144,9 +144,6 @@
     <Reference Include="Telerik.Windows.Diagrams.Core">
       <HintPath>Libs\Telerik.Windows.Diagrams.Core.dll</HintPath>
     </Reference>
-    <Reference Include="Telerik.Windows.Documents.AIConnector">
-      <HintPath>Libs\Telerik.Windows.Documents.AIConnector.dll</HintPath>
-    </Reference>
     <Reference Include="Telerik.Windows.Documents.CMapUtils">
       <HintPath>Libs\Telerik.Windows.Documents.CMapUtils.dll</HintPath>
     </Reference>

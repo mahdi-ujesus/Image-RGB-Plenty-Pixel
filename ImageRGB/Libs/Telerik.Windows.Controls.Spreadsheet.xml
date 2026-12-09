@@ -25521,11 +25521,6 @@
             Move page up horizontal.
             </summary>
         </member>
-        <member name="F:Telerik.Windows.Controls.Spreadsheet.Worksheets.Commands.MovementType.SelectCurrentRegion">
-            <summary>
-            Select Current Region
-            </summary>
-        </member>
         <member name="T:Telerik.Windows.Controls.Spreadsheet.Worksheets.Commands.SetBordersCommandParameter">
             <summary>
             Represents the command parameter for SetBordersCommand.
@@ -28352,18 +28347,12 @@
             Gets a value tha indicates if the URL passes our validation. If the URL is not trusted, the hyperlink will not be opened. Set this property to true to open the hyperlink.
             </summary>
         </member>
-        <member name="P:Telerik.Windows.Controls.Spreadsheet.Worksheets.MouseHandlers.HyperlinkClickedEventArgs.CellIndex">
-            <summary>
-            Gets the index of the cell that contains the hyperlink.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.MouseHandlers.HyperlinkClickedEventArgs.#ctor(System.String,System.Boolean,Telerik.Windows.Documents.Spreadsheet.Model.CellIndex)">
+        <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.MouseHandlers.HyperlinkClickedEventArgs.#ctor(System.String,System.Boolean)">
             <summary>
             Initializes a new instance of the <see cref="T:Telerik.Windows.Controls.Spreadsheet.Worksheets.MouseHandlers.HyperlinkClickedEventArgs"/> class.
             </summary>
             <param name="url">The URL of the hyperlink.</param> 
-            <param name="isTrustedUrl">A value that indicates if the URL passes our validation.</param> 
-            <param name="cellIndex">Index of the cell.</param>
+            <param name="isTrustedUrl">A value that indicates if the URL passes our validation.</param>
         </member>
         <member name="T:Telerik.Windows.Controls.Spreadsheet.Worksheets.MouseHandlers.PointerHandlersController">
             <summary>
@@ -29151,12 +29140,6 @@
             Moves to column end.
             </summary>
             <returns><c>True</c> if succeed..</returns>
-        </member>
-        <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.CellPosition.SelectCurrentRegion">
-            <summary>
-            Expand the selection to the current cell range.
-            </summary>
-            <returns></returns>
         </member>
         <member name="E:Telerik.Windows.Controls.Spreadsheet.Worksheets.CellPosition.PositionChanging">
             <summary>
@@ -30001,27 +29984,24 @@
             Clears the invalid data circles.
             </summary>
         </member>
-        <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.RadWorksheetEditor.OpenHyperlink(Telerik.Windows.Documents.Spreadsheet.Model.HyperlinkInfo,Telerik.Windows.Documents.Spreadsheet.Model.CellIndex)">
+        <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.RadWorksheetEditor.OpenHyperlink(Telerik.Windows.Documents.Spreadsheet.Model.HyperlinkInfo)">
             <summary>
             Opens the hyperlink.
             </summary>
             <param name="hyperlink">The hyperlink.</param>
-            <param name="cellIndex">Index of the cell.</param>
         </member>
-        <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.RadWorksheetEditor.OpenExternalHyperlink(Telerik.Windows.Documents.Spreadsheet.Model.HyperlinkInfo,Telerik.Windows.Documents.Spreadsheet.Model.CellIndex)">
+        <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.RadWorksheetEditor.OpenExternalHyperlink(Telerik.Windows.Documents.Spreadsheet.Model.HyperlinkInfo)">
             <summary>
             Opens external hyperlink.
             </summary>
             <param name="hyperlink">The hyperlink.</param>
-            <param name="cellIndex">Index of the cell.</param>
             <returns>Returns true if the hyperlink was opened successfully, otherwise false.</returns>
         </member>
-        <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.RadWorksheetEditor.OpenInternalHyperlink(Telerik.Windows.Documents.Spreadsheet.Model.HyperlinkInfo,Telerik.Windows.Documents.Spreadsheet.Model.CellIndex)">
+        <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.RadWorksheetEditor.OpenInternalHyperlink(Telerik.Windows.Documents.Spreadsheet.Model.HyperlinkInfo)">
             <summary>
             Opens internal hyperlink.
             </summary>
             <param name="hyperlink">The hyperlink.</param>
-            <param name="cellIndex">Index of the cell.</param>
             <returns>Returns true if the hyperlink was opened successfully, otherwise false.</returns>
         </member>
         <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.RadWorksheetEditor.EnsureActiveCellIsVisible">
@@ -31779,17 +31759,6 @@
             Gets or sets the value indicating whether the active selection is cell selection or shape selection.
             </summary>
             <value>The value returned is true if the active selection is cell selection and false if it is shape selection.</value>
-        </member>
-        <member name="P:Telerik.Windows.Controls.Spreadsheet.Worksheets.Selection.CurrentRegion">
-            <summary>
-            Gets the region that contains the active cell.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.Selection.GetCurrentRegion">
-            <summary>
-            Get the region that contains the active cell.
-            </summary>
-            <returns></returns> 
         </member>
         <member name="M:Telerik.Windows.Controls.Spreadsheet.Worksheets.Selection.#ctor(Telerik.Windows.Controls.Spreadsheet.Worksheets.RadWorksheetEditor)">
             <summary>

@@ -2794,12 +2794,6 @@
             <param name="index">The zero-based index of the item to remove.</param>
             <param name="count">The number of elements to remove.</param>
         </member>
-        <member name="M:Telerik.Windows.Documents.Core.Data.DocumentElementCollectionBase`2.OnAfterAdd(`0)">
-            <summary>
-            Called when the element is added.
-            </summary>
-            <param name="item">The element.</param>
-        </member>
         <member name="M:Telerik.Windows.Documents.Core.Data.DocumentElementCollectionBase`2.OnAfterRemove(`0)">
             <summary>
             Called when the element is removed.
@@ -3875,6 +3869,13 @@
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Exceptions.InvalidImageDataException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Exceptions.InvalidImageDataException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Exceptions.NotSupportedCCITTFaxDecodeFilterException">
             <summary>
             Represents an exception for a scan decoder which is not supported.
@@ -3897,6 +3898,13 @@
             </summary>
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Exceptions.NotSupportedCCITTFaxDecodeFilterException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Exceptions.NotSupportedCCITTFaxDecodeFilterException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Exceptions.NotSupportedFeatureException">
             <summary>
@@ -3921,6 +3929,13 @@
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Exceptions.NotSupportedFeatureException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Exceptions.NotSupportedFeatureException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Exceptions.NotSupportedScanDecoderException">
             <summary>
             Represents an exception for a document with a scan decoder which is not supported.
@@ -3944,6 +3959,13 @@
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Exceptions.NotSupportedScanDecoderException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Exceptions.NotSupportedScanDecoderException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Exceptions.NotSupportedScanEncoderException">
             <summary>
             Represents an exception for a scan decoder which is not supported.
@@ -3966,6 +3988,13 @@
             </summary>
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Exceptions.NotSupportedScanEncoderException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Exceptions.NotSupportedScanEncoderException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Media.ImageSource">
             <summary>
@@ -4416,16 +4445,6 @@
         <member name="M:Telerik.Windows.Documents.Primitives.Padding.ToString">
             <inheritdoc />
         </member>
-        <member name="T:Telerik.Windows.Documents.TextRepresentation.ISimpleTextDocument">
-            <summary>
-            Defines the behavior of a document which can be represented as plain text.
-            </summary>
-        </member>
-        <member name="P:Telerik.Windows.Documents.TextRepresentation.ISimpleTextDocumentInternal.Text">
-            <summary>
-            Gets the text representation of the document.
-            </summary>
-        </member>
         <member name="M:Telerik.Windows.Documents.Utilities.AlgebraExtensions.Minus(System.Windows.Point,System.Windows.Point)">
             <summary>
             Subtracts the specified p1.
@@ -4437,14 +4456,6 @@
         <member name="M:Telerik.Windows.Documents.Utilities.AlgebraExtensions.Multiply(System.Windows.Media.Matrix,System.Windows.Media.Matrix)">
             <summary>
             Multiplies the given matrices.
-            </summary>
-            <param name="m1">A matrix.</param>
-            <param name="m2">Another matrix.</param>
-            <returns></returns>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Utilities.AlgebraExtensions.MultiplyPrepend(System.Windows.Media.Matrix,System.Windows.Media.Matrix)">
-            <summary>
-            Multiplies the given matrices using prepend order.
             </summary>
             <param name="m1">A matrix.</param>
             <param name="m2">Another matrix.</param>
@@ -4560,41 +4571,6 @@
             The augmented point.
             </returns>
             <seealso cref="T:System.Windows.Vector">The Vector struct and its operations.</seealso>
-        </member>
-        <member name="T:Telerik.Windows.Documents.Utilities.StreamExtensions">
-            <summary>
-            Extensions for the <see cref="T:System.IO.Stream"/> class.
-            </summary>
-        </member>
-        <member name="M:Telerik.Windows.Documents.Utilities.StreamExtensions.ReadExactly(System.IO.Stream,System.Byte[],System.Int32,System.Int32)">
-            <summary>
-            Reads <paramref name="count"/> number of bytes from the current stream and advances the position within the stream.
-            </summary>
-            <param name="stream">
-            The stream to read from.
-            </param>
-            <param name="buffer">
-            An array of bytes. When this method returns, the buffer contains the specified byte array with the values
-            between <paramref name="offset"/> and (<paramref name="offset"/> + <paramref name="count"/> - 1) replaced
-            by the bytes read from the current stream.
-            </param>
-            <param name="offset">The byte offset in <paramref name="buffer"/> at which to begin storing the data read from the current stream.</param>
-            <param name="count">The number of bytes to be read from the current stream.</param>
-            <exception cref="T:System.ArgumentNullException"><paramref name="buffer"/> is <see langword="null"/>.</exception>
-            <exception cref="T:System.ArgumentOutOfRangeException">
-            <paramref name="offset"/> is outside the bounds of <paramref name="buffer"/>.
-            -or-
-            <paramref name="count"/> is negative.
-            -or-
-            The range specified by the combination of <paramref name="offset"/> and <paramref name="count"/> exceeds the
-            length of <paramref name="buffer"/>.
-            </exception>
-            <exception cref="T:System.IO.EndOfStreamException">
-            The end of the stream is reached before reading <paramref name="count"/> number of bytes.
-            </exception>
-            <remarks>
-            When <paramref name="count"/> is 0 (zero), this read operation will be completed without waiting for available data in the stream.
-            </remarks>
         </member>
         <member name="M:Telerik.Windows.Documents.Utilities.WriterBase.#ctor">
             <summary>

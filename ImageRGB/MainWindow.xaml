@@ -3,10 +3,9 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:telerik="http://schemas.telerik.com/xaml/WPF"
         xmlns:local="clr-namespace:ImageRGB"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="ImageRGB - Image Viewer" Height="450" Width="800">
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="50"/>
@@ -17,6 +16,7 @@
             <ColumnDefinition Width="100"/>
             <ColumnDefinition/>
         </Grid.ColumnDefinitions>
+
         <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right">
             <Button Name="btnclose" Content="X" Click="btnClose_Click" Width="40" Height="40" Background="Transparent" BorderBrush="Black"/>
             <Button Name="btnsize" Content="[]" Click="btnSize_Click" Width="40" Height="40" Background="Transparent" BorderBrush="Black"/>
@@ -31,14 +31,26 @@
             <Button Name="btnClear" Content="🗑️ Clear" Click="btnClear_Click" Height="40" Margin="0,5,0,5" Padding="5" TextBlock.TextAlignment="Center" VerticalContentAlignment="Center"/>
         </StackPanel>
 
-
         <Grid Grid.Row="1" Grid.Column="1" Background="White">
-            <ListBox Name="listBoxImages" ScrollViewer.VerticalScrollBarVisibility="Auto" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
-                
+            <ListBox Name="listBoxImage" ScrollViewer.VerticalScrollBarVisibility="Auto" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <Border BorderBrush="Black" BorderThickness="1" Margin="2" Padding="3">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Image Source="{Binding ImageSource}" Stretch="Uniform" Grid.Column="0"/>
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                    <TextBlock Text="{Binding FileName}" FontSize="15" Foreground="Black" Margin="2"/>
+                                    <TextBlock Text="{Binding FilePath}" FontSize="11" Foreground="Gray" TextTrimming="CharacterEllipsis"/>
+                                </StackPanel>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
             </ListBox>
         </Grid>
-        
-        
-
     </Grid>
 </Window>

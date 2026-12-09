@@ -476,9 +476,12 @@ $RECYCLE.BIN/
 *.msix
 *.msm
 *.msp
+Libs/*
+
 
 # Windows shortcuts
 *.lnk
 
 # Vim temporary swap files
 *.swp
+

@@ -1822,17 +1822,6 @@
             Called when a word is split during processing of a line string.
             </summary>
         </member>
-        <member name="F:Telerik.Windows.Controls.SyntaxEditor.Taggers.TaggerHelper.CommentsRegex">
-            <summary>
-            This regex pattern searches for multiline comments in languages like C#, JavaScript and SQL.
-            <example>
-            The multiline comments can be defined like so:
-            /* comment */
-            /* multi
-            line comment */
-            </example>
-            </summary>
-        </member>
         <member name="T:Telerik.Windows.Controls.SyntaxEditor.Taggers.XmlSyntaxHighlightingHelper">
             <summary>
             Class defining XML main language main parts as text format definitions.

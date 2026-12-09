@@ -1618,6 +1618,11 @@
             Occurs when a property value changes.
             </summary>
         </member>
+        <member name="P:Telerik.Windows.Zip.EncryptionSettingsBase.Algorithm">
+            <summary>
+            Gets name of the algorithm will be used for encryption/decryption.
+            </summary>
+        </member>
         <member name="P:Telerik.Windows.Zip.EncryptionSettingsBase.FileTime">
             <summary>
             Gets or sets last modification file date and time.
@@ -1678,6 +1683,21 @@
             Initialize crypto provider using given encryption settings.
             </summary>
             <param name="settings">Encryption settings.</param>
+        </member>
+        <member name="T:Telerik.Windows.Zip.DefaultCryptoProvider">
+            <summary>
+            Crypto provider which implements traditional PKWARE encryption.
+            </summary>
+        </member>
+        <member name="T:Telerik.Windows.Zip.DefaultEncryptionSettings">
+            <summary>
+            Encryption settings for the default cryptographic provider (traditional PKWARE encryption).
+            </summary>
+        </member>
+        <member name="M:Telerik.Windows.Zip.DefaultEncryptionSettings.#ctor">
+            <summary>
+            Initializes a new instance of the DefaultEncryptionSettings class.
+            </summary>
         </member>
         <member name="T:Telerik.Windows.Zip.PasswordEncryptionSettings">
             <summary>
@@ -2326,14 +2346,6 @@
             When <paramref name="count"/> is 0 (zero), this read operation will be completed without waiting for available data in the stream.
             </remarks>
         </member>
-        <member name="M:Telerik.Windows.Zip.Utilities.StreamExtensions.CopyTo(System.IO.Stream,System.IO.Stream,System.Nullable{System.TimeSpan})">
-            <summary>
-            Reads the bytes from the current stream and writes them to another stream.
-            </summary>
-            <param name="source">The stream from which the contents will be copied to another stream.</param>
-            <param name="destination">The stream to which the contents of the current stream will be copied.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
-        </member>
         <member name="T:Telerik.Windows.Zip.Zip64DataDescriptor">
             <summary>
             Represents data descriptor record described in the
@@ -2593,10 +2605,11 @@
             ZIP entries.
             </summary>
         </member>
-        <member name="M:Telerik.Windows.Zip.ZipArchive.#ctor">
+        <member name="M:Telerik.Windows.Zip.ZipArchive.#ctor(System.IO.Stream)">
             <summary>
             Initializes a new instance of the ZipArchive class from the specified stream.
             </summary>
+            <param name="stream">The stream that contains the archive to be read.</param>
         </member>
         <member name="M:Telerik.Windows.Zip.ZipArchive.#ctor(System.IO.Stream,Telerik.Windows.Zip.ZipArchiveMode,System.Boolean,System.Text.Encoding)">
             <summary>

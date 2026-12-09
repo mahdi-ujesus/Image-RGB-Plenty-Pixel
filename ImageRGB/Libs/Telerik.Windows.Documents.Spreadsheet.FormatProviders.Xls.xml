@@ -48744,7 +48744,7 @@
                         Throws if the content type doesn't exist or the XML format is
                         invalid.
         </member>
-        <member name="M:NPOI.OpenXml4Net.OPC.Internal.ContentTypeManager.Save(System.IO.Compression.ZipArchive)">
+        <member name="M:NPOI.OpenXml4Net.OPC.Internal.ContentTypeManager.Save(Telerik.Windows.Zip.ZipArchive)">
             Save the contents type part.
             
             @param outStream
@@ -48770,7 +48770,7 @@
                        The values to Append.
             @see #save(java.io.OutputStream)
         </member>
-        <member name="M:NPOI.OpenXml4Net.OPC.Internal.ContentTypeManager.SaveImpl(System.Xml.XmlDocument,System.IO.Compression.ZipArchive)">
+        <member name="M:NPOI.OpenXml4Net.OPC.Internal.ContentTypeManager.SaveImpl(System.Xml.XmlDocument,Telerik.Windows.Zip.ZipArchive)">
             Specific implementation of the save method. Call by the save() method,
             call before exiting.
             
@@ -48810,7 +48810,7 @@
              @version 1.0
              @see PartMarshaller
         </member>
-        <member name="M:NPOI.OpenXml4Net.OPC.Internal.Marshallers.DefaultMarshaller.Marshall(NPOI.OpenXml4Net.OPC.PackagePart,System.IO.Compression.ZipArchive)">
+        <member name="M:NPOI.OpenXml4Net.OPC.Internal.Marshallers.DefaultMarshaller.Marshall(NPOI.OpenXml4Net.OPC.PackagePart,Telerik.Windows.Zip.ZipArchive)">
              Save part in the output stream by using the save() method of the part.
             
              @throws OpenXml4NetException
@@ -48821,7 +48821,7 @@
             
              @author CDubet, Julien Chable
         </member>
-        <member name="M:NPOI.OpenXml4Net.OPC.Internal.Marshallers.PackagePropertiesMarshaller.Marshall(NPOI.OpenXml4Net.OPC.PackagePart,System.IO.Compression.ZipArchive)">
+        <member name="M:NPOI.OpenXml4Net.OPC.Internal.Marshallers.PackagePropertiesMarshaller.Marshall(NPOI.OpenXml4Net.OPC.PackagePart,Telerik.Windows.Zip.ZipArchive)">
             Marshall package core properties to an XML document. Always return
             <code>true</code>.
         </member>
@@ -48881,13 +48881,13 @@
             
              @author Julien Chable
         </member>
-        <member name="M:NPOI.OpenXml4Net.OPC.Internal.Marshallers.ZipPartMarshaller.Marshall(NPOI.OpenXml4Net.OPC.PackagePart,System.IO.Compression.ZipArchive)">
+        <member name="M:NPOI.OpenXml4Net.OPC.Internal.Marshallers.ZipPartMarshaller.Marshall(NPOI.OpenXml4Net.OPC.PackagePart,Telerik.Windows.Zip.ZipArchive)">
              Save the specified part.
             
              @throws OpenXml4NetException
                          Throws if an internal exception is thrown.
         </member>
-        <member name="M:NPOI.OpenXml4Net.OPC.Internal.Marshallers.ZipPartMarshaller.MarshallRelationshipPart(NPOI.OpenXml4Net.OPC.PackageRelationshipCollection,NPOI.OpenXml4Net.OPC.PackagePartName,System.IO.Compression.ZipArchive)">
+        <member name="M:NPOI.OpenXml4Net.OPC.Internal.Marshallers.ZipPartMarshaller.MarshallRelationshipPart(NPOI.OpenXml4Net.OPC.PackageRelationshipCollection,NPOI.OpenXml4Net.OPC.PackagePartName,Telerik.Windows.Zip.ZipArchive)">
              Save relationships into the part.
             
              @param rels
@@ -49244,7 +49244,7 @@
              @author Julien Chable
              @version 0.1
         </member>
-        <member name="M:NPOI.OpenXml4Net.OPC.Internal.PartMarshaller.Marshall(NPOI.OpenXml4Net.OPC.PackagePart,System.IO.Compression.ZipArchive)">
+        <member name="M:NPOI.OpenXml4Net.OPC.Internal.PartMarshaller.Marshall(NPOI.OpenXml4Net.OPC.PackagePart,Telerik.Windows.Zip.ZipArchive)">
              Save the content of the package in the stream
             
              @param part
@@ -50336,7 +50336,7 @@
         <member name="M:NPOI.OpenXml4Net.OPC.PackagePart.GetOutputStreamImpl">
             Abstract method that get the output stream of this part.
         </member>
-        <member name="M:NPOI.OpenXml4Net.OPC.PackagePart.Save(System.IO.Compression.ZipArchive)">
+        <member name="M:NPOI.OpenXml4Net.OPC.PackagePart.Save(Telerik.Windows.Zip.ZipArchive)">
             Save the content of this part and the associated relationships part (if
             this part own at least one relationship) into the specified output
             stream.
@@ -51363,7 +51363,7 @@
              @throws InvalidFormatException
                          Throws if the package is not valid.
         </member>
-        <member name="M:NPOI.OpenXml4Net.OPC.ZipPackage.BuildPartName(System.IO.Compression.ZipArchiveEntry)">
+        <member name="M:NPOI.OpenXml4Net.OPC.ZipPackage.BuildPartName(Telerik.Windows.Zip.ZipArchiveEntry)">
             Builds a PackagePartName for the given ZipEntry,
              or null if it's the content types / invalid part
         </member>
@@ -51443,7 +51443,7 @@
             @throws InvalidFormatException
                         Throws if the content of this part invalid.
         </member>
-        <member name="M:NPOI.OpenXml4Net.OPC.ZipPackagePart.#ctor(NPOI.OpenXml4Net.OPC.OPCPackage,System.IO.Compression.ZipArchiveEntry,NPOI.OpenXml4Net.OPC.PackagePartName,System.String)">
+        <member name="M:NPOI.OpenXml4Net.OPC.ZipPackagePart.#ctor(NPOI.OpenXml4Net.OPC.OPCPackage,Telerik.Windows.Zip.ZipArchiveEntry,NPOI.OpenXml4Net.OPC.PackagePartName,System.String)">
             Constructor.
             
             @param container

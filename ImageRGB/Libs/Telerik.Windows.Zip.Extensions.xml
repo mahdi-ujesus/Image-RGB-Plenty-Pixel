@@ -104,16 +104,6 @@
             <param name="entryName">The name of the entry to create in the zip archive.</param>
             <returns>New entry in archive.</returns>
         </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateEntryFromFile(Telerik.Windows.Zip.ZipArchive,System.String,System.String,System.Nullable{System.TimeSpan})">
-            <summary>
-            Archives a file by compressing it and adding it to the zip archive.
-            </summary>
-            <param name="destination">The zip archive to add the file to.</param>
-            <param name="sourceFileName">The path to the file to be archived. You can specify either a relative or an absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="entryName">The name of the entry to create in the zip archive.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
-            <returns>New entry in archive.</returns>
-        </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateEntryFromFile(Telerik.Windows.Zip.ZipArchive,System.String,System.String,Telerik.Windows.Zip.CompressionLevel)">
             <summary>
             Archives a file by compressing it using the specified compression level and adding it to the zip archive.
@@ -122,17 +112,6 @@
             <param name="sourceFileName">The path to the file to be archived. You can specify either a relative or an absolute path. A relative path is interpreted as relative to the current working directory.</param>
             <param name="entryName">The name of the entry to create in the zip archive.</param>
             <param name="compressionLevel">One of the enumeration values that indicates whether to emphasize speed or compression effectiveness when creating the entry.</param>
-            <returns>New entry in archive.</returns>
-        </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateEntryFromFile(Telerik.Windows.Zip.ZipArchive,System.String,System.String,Telerik.Windows.Zip.CompressionLevel,System.Nullable{System.TimeSpan})">
-            <summary>
-            Archives a file by compressing it using the specified compression level and adding it to the zip archive.
-            </summary>
-            <param name="destination">The zip archive to add the file to.</param>
-            <param name="sourceFileName">The path to the file to be archived. You can specify either a relative or an absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="entryName">The name of the entry to create in the zip archive.</param>
-            <param name="compressionLevel">One of the enumeration values that indicates whether to emphasize speed or compression effectiveness when creating the entry.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
             <returns>New entry in archive.</returns>
         </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateEntryFromFile(Telerik.Windows.Zip.ZipArchive,System.String,System.String,Telerik.Windows.Zip.CompressionSettings)">
@@ -145,31 +124,12 @@
             <param name="compressionSettings">Compression settings.</param>
             <returns>New entry in archive.</returns>
         </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateEntryFromFile(Telerik.Windows.Zip.ZipArchive,System.String,System.String,Telerik.Windows.Zip.CompressionSettings,System.Nullable{System.TimeSpan})">
-            <summary>
-            Archives a file by compressing it using the specified compression settings and adding it to the zip archive.
-            </summary>
-            <param name="destination">The zip archive to add the file to.</param>
-            <param name="sourceFileName">The path to the file to be archived. You can specify either a relative or an absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="entryName">The name of the entry to create in the zip archive.</param>
-            <param name="compressionSettings">Compression settings.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
-            <returns>New entry in archive.</returns>
-        </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateFromDirectory(System.String,System.String)">
             <summary>
             Creates a zip archive that contains the files and directories from the specified directory.
             </summary>
             <param name="sourceDirectoryName">The path to the directory to be archived, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
             <param name="destinationArchiveFileName">The path of the archive to be created, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-        </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateFromDirectory(System.String,System.String,System.Nullable{System.TimeSpan})">
-            <summary>
-            Creates a zip archive that contains the files and directories from the specified directory.
-            </summary>
-            <param name="sourceDirectoryName">The path to the directory to be archived, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="destinationArchiveFileName">The path of the archive to be created, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
         </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateFromDirectory(System.String,System.String,Telerik.Windows.Zip.CompressionLevel,System.Boolean)">
             <summary>
@@ -179,16 +139,6 @@
             <param name="destinationArchiveFileName">The path of the archive to be created, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
             <param name="compressionLevel">One of the enumeration values that indicates whether to emphasize speed or compression effectiveness when creating the entry.</param>
             <param name="includeBaseDirectory">True to include the directory name from sourceDirectoryName at the root of the archive; false to include only the contents of the directory.</param>
-        </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateFromDirectory(System.String,System.String,Telerik.Windows.Zip.CompressionLevel,System.Boolean,System.Nullable{System.TimeSpan})">
-            <summary>
-            Creates a zip archive that contains the files and directories from the specified directory, uses the specified compression level, and optionally includes the base directory.
-            </summary>
-            <param name="sourceDirectoryName">The path to the directory to be archived, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="destinationArchiveFileName">The path of the archive to be created, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="compressionLevel">One of the enumeration values that indicates whether to emphasize speed or compression effectiveness when creating the entry.</param>
-            <param name="includeBaseDirectory">True to include the directory name from sourceDirectoryName at the root of the archive; false to include only the contents of the directory.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
         </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateFromDirectory(System.String,System.String,Telerik.Windows.Zip.CompressionLevel,System.Boolean,System.Text.Encoding)">
             <summary>
@@ -200,17 +150,6 @@
             <param name="includeBaseDirectory">True to include the directory name from sourceDirectoryName at the root of the archive; false to include only the contents of the directory.</param>
             <param name="entryNameEncoding">The encoding to use when reading or writing entry names in this archive. Specify a value for this parameter only when an encoding is required for interoperability with zip archive tools and libraries that do not support UTF-8 encoding for entry names.</param>
         </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateFromDirectory(System.String,System.String,Telerik.Windows.Zip.CompressionLevel,System.Boolean,System.Text.Encoding,System.Nullable{System.TimeSpan})">
-            <summary>
-            Creates a zip archive that contains the files and directories from the specified directory, uses the specified compression level, and optionally includes the base directory.
-            </summary>
-            <param name="sourceDirectoryName">The path to the directory to be archived, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="destinationArchiveFileName">The path of the archive to be created, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="compressionLevel">One of the enumeration values that indicates whether to emphasize speed or compression effectiveness when creating the entry.</param>
-            <param name="includeBaseDirectory">True to include the directory name from sourceDirectoryName at the root of the archive; false to include only the contents of the directory.</param>
-            <param name="entryNameEncoding">The encoding to use when reading or writing entry names in this archive. Specify a value for this parameter only when an encoding is required for interoperability with zip archive tools and libraries that do not support UTF-8 encoding for entry names.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
-        </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateFromDirectory(System.String,System.String,Telerik.Windows.Zip.CompressionSettings,System.Boolean,System.Text.Encoding)">
             <summary>
             Creates a zip archive that contains the files and directories from the specified directory, uses the specified compression settings, and optionally includes the base directory.
@@ -221,28 +160,6 @@
             <param name="includeBaseDirectory">True to include the directory name from sourceDirectoryName at the root of the archive; false to include only the contents of the directory.</param>
             <param name="entryNameEncoding">The encoding to use when reading or writing entry names in this archive. Specify a value for this parameter only when an encoding is required for interoperability with zip archive tools and libraries that do not support UTF-8 encoding for entry names.</param>
         </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateFromDirectory(System.String,System.String,Telerik.Windows.Zip.CompressionSettings,System.Boolean,System.Text.Encoding,System.Nullable{System.TimeSpan})">
-            <summary>
-            Creates a zip archive that contains the files and directories from the specified directory, uses the specified compression settings, and optionally includes the base directory.
-            </summary>
-            <param name="sourceDirectoryName">The path to the directory to be archived, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="destinationArchiveFileName">The path of the archive to be created, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="compressionSettings">Compression settings.</param>
-            <param name="includeBaseDirectory">True to include the directory name from sourceDirectoryName at the root of the archive; false to include only the contents of the directory.</param>
-            <param name="entryNameEncoding">The encoding to use when reading or writing entry names in this archive. Specify a value for this parameter only when an encoding is required for interoperability with zip archive tools and libraries that do not support UTF-8 encoding for entry names.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
-        </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.CreateFromDirectory(System.String,System.String,Telerik.Windows.Zip.CompressionSettings,System.Boolean,System.Text.Encoding,System.Threading.CancellationToken)">
-            <summary>
-            Creates a zip archive that contains the files and directories from the specified directory, uses the specified compression settings, and optionally includes the base directory.
-            </summary>
-            <param name="sourceDirectoryName">The path to the directory to be archived, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="destinationArchiveFileName">The path of the archive to be created, specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="compressionSettings">Compression settings.</param>
-            <param name="includeBaseDirectory">True to include the directory name from sourceDirectoryName at the root of the archive; false to include only the contents of the directory.</param>
-            <param name="entryNameEncoding">The encoding to use when reading or writing entry names in this archive. Specify a value for this parameter only when an encoding is required for interoperability with zip archive tools and libraries that do not support UTF-8 encoding for entry names.</param>
-            <param name="cancellationToken">The cancellation token used to cancel the operation.</param>
-        </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.ExtractToDirectory(System.String,System.String)">
             <summary>
             Extracts all the files in the specified zip archive to a directory on the file system.
@@ -250,15 +167,6 @@
             <param name="sourceArchiveFileName">The path to the archive that is to be extracted.</param>
             <param name="destinationDirectoryName">The path to the directory in which to place the extracted files, 
             specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-        </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.ExtractToDirectory(System.String,System.String,System.Nullable{System.TimeSpan})">
-            <summary>
-            Extracts all the files in the specified zip archive to a directory on the file system.
-            </summary>
-            <param name="sourceArchiveFileName">The path to the archive that is to be extracted.</param>
-            <param name="destinationDirectoryName">The path to the directory in which to place the extracted files, 
-            specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
         </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.ExtractToDirectory(System.String,System.String,System.Text.Encoding)">
             <summary>
@@ -271,32 +179,12 @@
             Specify a value for this parameter only when an encoding is required for interoperability with zip archive 
             tools and libraries that do not support UTF-8 encoding for entry names.</param>
         </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.ExtractToDirectory(System.String,System.String,System.Text.Encoding,System.Nullable{System.TimeSpan})">
-            <summary>
-            Extracts all the files in the specified zip archive to a directory on the file system and uses the specified character encoding for entry names.
-            </summary>
-            <param name="sourceArchiveFileName">The path to the archive that is to be extracted.</param>
-            <param name="destinationDirectoryName">The path to the directory in which to place the extracted files, 
-            specified as a relative or absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="entryNameEncoding">The encoding to use when reading or writing entry names in this archive. 
-            Specify a value for this parameter only when an encoding is required for interoperability with zip archive 
-            tools and libraries that do not support UTF-8 encoding for entry names.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
-        </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.ExtractToDirectory(Telerik.Windows.Zip.ZipArchive,System.String)">
             <summary>
             Extracts all the files in the zip archive to a directory on the file system.
             </summary>
             <param name="source">The zip archive to extract files from.</param>
             <param name="destinationDirectoryName">The path to the directory to place the extracted files in. You can specify either a relative or an absolute path. A relative path is interpreted as relative to the current working directory.</param>
-        </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.ExtractToDirectory(Telerik.Windows.Zip.ZipArchive,System.String,System.Nullable{System.TimeSpan})">
-            <summary>
-            Extracts all the files in the zip archive to a directory on the file system.
-            </summary>
-            <param name="source">The zip archive to extract files from.</param>
-            <param name="destinationDirectoryName">The path to the directory to place the extracted files in. You can specify either a relative or an absolute path. A relative path is interpreted as relative to the current working directory.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
         </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.ExtractToFile(Telerik.Windows.Zip.ZipArchiveEntry,System.String)">
             <summary>
@@ -307,16 +195,6 @@
             of the entry. You can specify either a relative or an absolute path. A relative path 
             is interpreted as relative to the current working directory.</param>
         </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.ExtractToFile(Telerik.Windows.Zip.ZipArchiveEntry,System.String,System.Nullable{System.TimeSpan})">
-            <summary>
-            Extracts an entry in the zip archive to a file.
-            </summary>
-            <param name="source">The zip archive entry to extract a file from.</param>
-            <param name="destinationFileName">The path of the file to create from the contents 
-            of the entry. You can specify either a relative or an absolute path. A relative path 
-            is interpreted as relative to the current working directory.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
-        </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.ExtractToFile(Telerik.Windows.Zip.ZipArchiveEntry,System.String,System.Boolean)">
             <summary>
             Extracts an entry in the zip archive to a file, and optionally overwrites an existing file that has the same name.
@@ -326,17 +204,6 @@
             of the entry. You can specify either a relative or an absolute path. A relative path 
             is interpreted as relative to the current working directory.</param>
             <param name="overwrite">True to overwrite an existing file that has the same name as the destination file; otherwise, false.</param>
-        </member>
-        <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.ExtractToFile(Telerik.Windows.Zip.ZipArchiveEntry,System.String,System.Boolean,System.Nullable{System.TimeSpan})">
-            <summary>
-            Extracts an entry in the zip archive to a file, and optionally overwrites an existing file that has the same name.
-            </summary>
-            <param name="source">The zip archive entry to extract a file from.</param>
-            <param name="destinationFileName">The path of the file to create from the contents 
-            of the entry. You can specify either a relative or an absolute path. A relative path 
-            is interpreted as relative to the current working directory.</param>
-            <param name="overwrite">True to overwrite an existing file that has the same name as the destination file; otherwise, false.</param>
-            <param name="timeout">The time period after which the operation will be cancelled.</param>
         </member>
         <member name="M:Telerik.Windows.Zip.Extensions.ZipFile.Open(System.String,Telerik.Windows.Zip.ZipArchiveMode)">
             <summary>

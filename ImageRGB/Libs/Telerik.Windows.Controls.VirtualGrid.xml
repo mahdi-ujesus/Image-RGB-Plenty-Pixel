@@ -71,7 +71,7 @@
         </member>
         <member name="P:Telerik.Windows.Controls.VirtualGrid.CellDecorationEventArgs.CellTextPadding">
             <summary>
-            Gets or sets the cell text padding.
+            Gets or sets the cell text paddding.
             </summary>
         </member>
         <member name="T:Telerik.Windows.Controls.VirtualGrid.OverlayBrushesEventArgs">

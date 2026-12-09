@@ -7606,6 +7606,11 @@
             Identifies the IsAutoUpdateSuppressedProperty.
             </summary>
         </member>
+        <member name="F:Telerik.Windows.Controls.RadDiagramConnection.ConnectorCenterPointProperty">
+            <summary>
+            Identifies the ConnectorCenterPoint.
+            </summary>
+        </member>
         <member name="F:Telerik.Windows.Controls.RadDiagramConnection.RouteProperty">
             <summary>
             Identifies the RouteProperty property.
@@ -7799,6 +7804,16 @@
         <member name="M:Telerik.Windows.Controls.RadDiagramConnection.SetIsAutoUpdateSuppressed(System.Windows.DependencyObject,System.Boolean)">
             <summary>
             Sets the IsUpdateNeeded.
+            </summary>
+        </member>
+        <member name="M:Telerik.Windows.Controls.RadDiagramConnection.GetConnectorCenterPoint(System.Windows.DependencyObject)">
+            <summary>
+            Sets the ConnectorCenterPoint.
+            </summary>
+        </member>
+        <member name="M:Telerik.Windows.Controls.RadDiagramConnection.SetConnectorCenterPoint(System.Windows.DependencyObject,System.Windows.Point)">
+            <summary>
+            Sets the ConnectorCenterPoint.
             </summary>
         </member>
         <member name="M:Telerik.Windows.Controls.RadDiagramConnection.Deserialize(Telerik.Windows.Diagrams.Core.SerializationInfo)">

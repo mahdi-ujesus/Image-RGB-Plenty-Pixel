@@ -1,15 +1,19 @@
 ﻿<Window x:Class="ImageRGB.shoHisto.chartColor"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:telerik="http://schemas.telerik.com/xaml/WPF"
-        xmlns:local="clr-namespace:ImageRGB.shoHisto"
-        mc:Ignorable="d"
-        Title="chartColor" Height="450" Width="800">
-    <Grid>
-        
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:telerik="http://schemas.telerik.com/2008/xaml/presentation"
+        Title="histogramcolor"
+        Height="250"
+        Width="400">
 
-
+    <Grid Background="White">
+        <telerik:RadCartesianChart Name="histogramChart"  Margin="10">
+            <telerik:RadCartesianChart.HorizontalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.HorizontalAxis>
+            <telerik:RadCartesianChart.VerticalAxis>
+                <telerik:LinearAxis/>
+            </telerik:RadCartesianChart.VerticalAxis>
+        </telerik:RadCartesianChart>
     </Grid>
 </Window>
+    

@@ -204,11 +204,28 @@
             </summary>
             <param name="validationErrors">The validation errors.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Docx.Validation.InvalidDocumentException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Docx.Validation.InvalidDocumentException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
         <member name="P:Telerik.Windows.Documents.Flow.FormatProviders.Docx.Validation.InvalidDocumentException.ValidationErrors">
             <summary>
             Gets the validation errors.
             </summary>
             <value>The validation errors.</value>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Docx.Validation.InvalidDocumentException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Provides COM objects with version-independent access to the <see cref="M:System.Exception.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)" />
+            method.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            object that holds the serialized object data about the exception being thrown.</param>
+            <param name="context">The <see cref="T:System.Runtime.Serialization.StreamingContext" />
+            structure that contains contextual information about the source or destination.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Docx.Validation.DocxValidator">
             <summary>
@@ -710,6 +727,13 @@
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfBraceNestingException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfBraceNestingException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfColorTableFormatException">
             <summary>
             Represents errors related to the color table in an RTF document.
@@ -732,6 +756,13 @@
             </summary>
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfColorTableFormatException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfColorTableFormatException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfEmptyDocumentException">
             <summary>
@@ -756,6 +787,13 @@
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfEmptyDocumentException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfEmptyDocumentException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfEncodingException">
             <summary>
             Represents errors related to encoding when opening RTF document.
@@ -778,6 +816,13 @@
             </summary>
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfEncodingException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfEncodingException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfException">
             <summary>
@@ -802,6 +847,13 @@
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfHexEncodingException">
             <summary>
             Represents errors related to hex encoding when opening RTF document.
@@ -824,6 +876,13 @@
             </summary>
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfHexEncodingException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfHexEncodingException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfMultiByteEncodingException">
             <summary>
@@ -848,6 +907,13 @@
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfMultiByteEncodingException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfMultiByteEncodingException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfParserException">
             <summary>
             Represents errors related to parsing the RTF document.
@@ -871,6 +937,13 @@
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfParserException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfParserException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfStructureException">
             <summary>
             Represents errors related to invalid structure when importing RTF document.
@@ -893,6 +966,13 @@
             </summary>
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfStructureException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfStructureException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfUnexpectedElementException">
             <summary>
@@ -932,6 +1012,13 @@
             <param name="actual">The actual.</param>
             <param name="message">The message.</param>
         </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfUnexpectedElementException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfUnexpectedElementException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
+        </member>
         <member name="P:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfUnexpectedElementException.Expected">
             <summary>
             Gets the expected element.
@@ -943,6 +1030,18 @@
             Gets the actual element.
             </summary>
             <value>The actual.</value>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfUnexpectedElementException.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Populates a <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            with the data needed to serialize the target object.
+            </summary>
+            <param name="info">The <see cref="T:System.Runtime.Serialization.SerializationInfo" />
+            to populate with data.</param>
+            <param name="context">The destination (see <see cref="T:System.Runtime.Serialization.StreamingContext" />)
+            for this serialization.</param>
+            <exception cref="T:System.Security.SecurityException">The caller does not have
+            the required permission. </exception>
         </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfUnicodeEncodingException">
             <summary>
@@ -966,6 +1065,13 @@
             </summary>
             <param name="message">The message.</param>
             <param name="cause">The cause.</param>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfUnicodeEncodingException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.Exceptions.RtfUnicodeEncodingException" /> class.
+            </summary>
+            <param name="info">The info.</param>
+            <param name="context">The context.</param>
         </member>
         <member name="T:Telerik.Windows.Documents.Flow.FormatProviders.Rtf.RtfExportSettings">
             <summary>
@@ -2322,6 +2428,11 @@
             <param name="innerException">The inner exception.</param>
         </member>
         <member name="M:Telerik.Windows.Documents.Flow.Model.Annotations.StructuredDocumentTags.Builders.SdtBuilderFailureException.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.Model.Annotations.StructuredDocumentTags.Builders.SdtBuilderFailureException" /> class.
+            </summary>
+        </member>
+        <member name="M:Telerik.Windows.Documents.Flow.Model.Annotations.StructuredDocumentTags.Builders.SdtBuilderFailureException.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)">
             <summary>
             Initializes a new instance of the <see cref="T:Telerik.Windows.Documents.Flow.Model.Annotations.StructuredDocumentTags.Builders.SdtBuilderFailureException" /> class.
             </summary>
